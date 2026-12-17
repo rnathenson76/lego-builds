@@ -1,0 +1,4 @@
+__pycache__/
+renders/
+# The finished film lives in a GitHub Release, not in git (too big).
+video/*.mp4
